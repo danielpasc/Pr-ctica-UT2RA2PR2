@@ -1,0 +1,11 @@
+vosk-es/
+native/*.dll
+*.zip
+*.tar.gz
+bin/
+native/
+vosk-es/
+*.dll
+*.zip
+*.tar.gz
+*.dat
